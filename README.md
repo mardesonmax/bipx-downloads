@@ -1,6 +1,10 @@
 # Baixar o BIPX para Windows
 
-**Versão piloto 1.1.0 · Piloto 3** — Caixa e Pedidos online.
+**Piloto 1.5.0 em preparação para download público.** Essa versão traz as telas de caixa e pedidos do portal para o aplicativo Windows. Os quatro instaladores passaram nos testes automatizados.
+
+## Download disponível · 1.1.0 (Piloto 3)
+
+Escolha o instalador pelo tipo de sistema do computador.
 
 | Sistema do computador | Instalador |
 | --- | --- |
@@ -9,4 +13,4 @@
 
 Para conferir a versão e o tipo de sistema, abra **Configurações → Sistema → Sobre** no Windows.
 
-[Instruções de instalação e atualização](https://github.com/mardesonmax/bipx-downloads/releases/tag/v1.1.0-piloto.3) · [Todas as versões](https://github.com/mardesonmax/bipx-downloads/releases)
+[Instruções da versão 1.1.0](https://github.com/mardesonmax/bipx-downloads/releases/tag/v1.1.0-piloto.3) · [Última release pública](https://github.com/mardesonmax/bipx-downloads/releases/latest) · [Todas as versões](https://github.com/mardesonmax/bipx-downloads/releases)
